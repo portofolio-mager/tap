@@ -4,8 +4,8 @@
 class Todo < Formula
   desc 'Feature-rich console based todo list manager (renamed from taskwarrior)'
   homepage 'https://taskwarrior.org/'
-  url 'https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.4.1/task-3.4.1.tar.gz'
-  sha256 '23eb60f73e42f16111cc3912b44ee12be6768860a2db2a9c6a47f8ac4786bac3'
+  url 'https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v3.4.2/task-3.4.2.tar.gz'
+  sha256 'd302761fcd1268e4a5a545613a2b68c61abd50c0bcaade3b3e68d728dd02e716'
   license 'MIT'
   head 'https://github.com/GothenburgBitFactory/taskwarrior.git', branch: 'develop'
 
